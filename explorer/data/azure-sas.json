@@ -1,20 +1,20 @@
 {
   "account": "saferstreets",
-  "generated_at": "2026-11-20T14:35:21.476Z",
-  "expires_on": "2027-01-04T14:35:21.474Z",
+  "generated_at": "2026-12-05T14:54:07.027Z",
+  "expires_on": "2027-01-19T14:54:07.024Z",
   "blobs": {
-    "phase2/extract/crime_data.parquet": "sv=2026-10-06&spr=https&se=2027-01-04T14%3A35%3A21Z&sr=b&sp=r&sig=tLViS6uVhkea5BmINasn98sXB6N4YKbvsgC1e%2F%2Fxdz8%3D",
-    "phase2/extract/police_force_areas.parquet": "sv=2026-10-06&spr=https&se=2027-01-04T14%3A35%3A21Z&sr=b&sp=r&sig=WWROS2t7NHLfAJHmdL9F7Nz7B2moLFzZ%2FEA3%2FIqrNzk%3D",
-    "phase2/transform/h3r9_geogs.parquet": "sv=2026-10-06&spr=https&se=2027-01-04T14%3A35%3A21Z&sr=b&sp=r&sig=wiiyBHPQFSFGaee6kXeQtys6nU8aWe9c2cevRp2YZbU%3D",
-    "phase2/transform/msoa21cd_crime_counts.parquet": "sv=2026-10-06&spr=https&se=2027-01-04T14%3A35%3A21Z&sr=b&sp=r&sig=JIsq8T0wIinFMCX%2Fh7cujeY%2FSeCrCa7PG%2Bxg5MSeORw%3D",
-    "phase2/extract/msoa_2021.parquet": "sv=2026-10-06&spr=https&se=2027-01-04T14%3A35%3A21Z&sr=b&sp=r&sig=w%2Fh%2B7GQd6mIwjTcT5jP8elhJ2W4MEkI%2BsU67BcMyomw%3D",
-    "phase2/transform/lsoa21cd_crime_counts.parquet": "sv=2026-10-06&spr=https&se=2027-01-04T14%3A35%3A21Z&sr=b&sp=r&sig=nSYpag3MjCl4MGtDZU2ZFTap2hfQ7Ywt2P28mt7hPAM%3D",
-    "phase2/extract/lsoa_2021.parquet": "sv=2026-10-06&spr=https&se=2027-01-04T14%3A35%3A21Z&sr=b&sp=r&sig=lsOikAQISnKx9kH8LVA5ZzAeEY2WMBLthOF7EgaR1Ek%3D",
-    "phase2/transform/oa21cd_crime_counts.parquet": "sv=2026-10-06&spr=https&se=2027-01-04T14%3A35%3A21Z&sr=b&sp=r&sig=Q5%2BgKlojNMu1ZMjBstaZHa2MHTJ2ibua%2FdQeTruWYLg%3D",
-    "phase2/extract/output_areas_2021.parquet": "sv=2026-10-06&spr=https&se=2027-01-04T14%3A35%3A21Z&sr=b&sp=r&sig=OBFL6d%2BIBlgb3r756y8xhY4utmjw4zcPI5VxFIeNdv8%3D",
-    "phase2/transform/h3r9_crime_counts.parquet": "sv=2026-10-06&spr=https&se=2027-01-04T14%3A35%3A21Z&sr=b&sp=r&sig=VzaMZP5TCncacSCmYS4Lw5RSYqr5qhLX2RN9gbW5ayA%3D",
-    "phase2/transform/bh350eef_geogs.parquet": "sv=2026-10-06&spr=https&se=2027-01-04T14%3A35%3A21Z&sr=b&sp=r&sig=vZqlBY8b6L%2F2hL%2BVJTmB2cG9ZDroSB%2BHtTgEajadmdA%3D",
-    "phase2/transform/bh350eef_crime_counts.parquet": "sv=2026-10-06&spr=https&se=2027-01-04T14%3A35%3A21Z&sr=b&sp=r&sig=XGRPkJtOHYD598NLafmOdyxEC72XJesMm9h%2BlVR12EA%3D",
-    "phase2/extract/bh350eef.parquet": "sv=2026-10-06&spr=https&se=2027-01-04T14%3A35%3A21Z&sr=b&sp=r&sig=WcKWfWuRgXaka2CrFWck6oV%2BrI1D2aJ1uRa%2FyOtdUt8%3D"
+    "phase2/extract/crime_data.parquet": "sv=2026-10-06&spr=https&se=2027-01-19T14%3A54%3A07Z&sr=b&sp=r&sig=ArdpLJD%2B%2FawSB%2FUmxRIT7SwOM1KI%2FIyvFai44gtgTPU%3D",
+    "phase2/extract/police_force_areas.parquet": "sv=2026-10-06&spr=https&se=2027-01-19T14%3A54%3A07Z&sr=b&sp=r&sig=EXCAmPiXXM0Upa5OOaPeZgsvQ838YLqW2l8h8AGfnpA%3D",
+    "phase2/transform/h3r9_geogs.parquet": "sv=2026-10-06&spr=https&se=2027-01-19T14%3A54%3A07Z&sr=b&sp=r&sig=wv6bRMd6kC3uvSrv1JXHrk0N%2FZ6D3b9kb5JvEhe32XE%3D",
+    "phase2/transform/msoa21cd_crime_counts.parquet": "sv=2026-10-06&spr=https&se=2027-01-19T14%3A54%3A07Z&sr=b&sp=r&sig=jTjtr3rkwtCLG4v3H2%2FMKxwkf%2FJQUOm79T%2Ba9yvYRhM%3D",
+    "phase2/extract/msoa_2021.parquet": "sv=2026-10-06&spr=https&se=2027-01-19T14%3A54%3A07Z&sr=b&sp=r&sig=fO8nG3DaymPmeOx6eWm4j9zJ20mBb0y%2F21Y23apBBKk%3D",
+    "phase2/transform/lsoa21cd_crime_counts.parquet": "sv=2026-10-06&spr=https&se=2027-01-19T14%3A54%3A07Z&sr=b&sp=r&sig=G4M1ogHa%2FLR6lzNZCWeT5I8SV3viFA22hhkLI10GS94%3D",
+    "phase2/extract/lsoa_2021.parquet": "sv=2026-10-06&spr=https&se=2027-01-19T14%3A54%3A07Z&sr=b&sp=r&sig=pkb65gcxY%2BuofacYb9GwZntLXF4acatlNfDPM3rdUcM%3D",
+    "phase2/transform/oa21cd_crime_counts.parquet": "sv=2026-10-06&spr=https&se=2027-01-19T14%3A54%3A07Z&sr=b&sp=r&sig=Kzupu8E%2F0ALR2MTc2BLh5K4SzX7CrOhzYtH4WOUWjUU%3D",
+    "phase2/extract/output_areas_2021.parquet": "sv=2026-10-06&spr=https&se=2027-01-19T14%3A54%3A07Z&sr=b&sp=r&sig=RBVUApgVRoA5VrklZJVse2JfeGMOy%2BA7VZ%2BjUQrERhU%3D",
+    "phase2/transform/h3r9_crime_counts.parquet": "sv=2026-10-06&spr=https&se=2027-01-19T14%3A54%3A07Z&sr=b&sp=r&sig=3pYBQn%2BfiY%2BK6g3UYiCtPIgZljcXAR5xvKWdUAf7JQk%3D",
+    "phase2/transform/bh350eef_geogs.parquet": "sv=2026-10-06&spr=https&se=2027-01-19T14%3A54%3A07Z&sr=b&sp=r&sig=JeWfiDnr3luPg%2BI3byUtunHlsdfuzkUMKSX8OHFrvzU%3D",
+    "phase2/transform/bh350eef_crime_counts.parquet": "sv=2026-10-06&spr=https&se=2027-01-19T14%3A54%3A07Z&sr=b&sp=r&sig=UQh%2FFpjIO77CMJAMuYYOzisXXLIz%2FikdFvuywkUs8Ew%3D",
+    "phase2/extract/bh350eef.parquet": "sv=2026-10-06&spr=https&se=2027-01-19T14%3A54%3A07Z&sr=b&sp=r&sig=DWxEauhFwLsBjk2Qy3jT9nmqcm2RxB2hmcKVRX76cQA%3D"
   }
 }

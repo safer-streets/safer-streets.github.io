@@ -7,9 +7,9 @@
 // strokes, per-feature tooltips and the hotspot table, and per-feature opacity is a single-hue
 // alpha ramp (sequential by magnitude).
 
-import { MapLibreMap, NavigationControl, setWorkerUrl } from "../../_npm/maplibre-gl@6.19.0/5b44368d.js";
-import { MapboxOverlay } from "../../_npm/@deck.gl/mapbox@9.4.1/3b1bdcef.js";
-import { GeoJsonLayer } from "../../_npm/@deck.gl/layers@9.4.1/0748cb46.js";
+import { MapLibreMap, NavigationControl, setWorkerUrl } from "../../_npm/maplibre-gl@6.21.0/e9e5bff5.js";
+import { MapboxOverlay } from "../../_npm/@deck.gl/mapbox@9.4.2/aa997e57.js";
+import { GeoJsonLayer } from "../../_npm/@deck.gl/layers@9.4.2/331f2bea.js";
 
 const BASEMAP = {
   light: "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json",
